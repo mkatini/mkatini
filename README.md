@@ -7,5 +7,5 @@ I'm a Data Analyst transitioning into tech, focused on turning raw data into act
 - 🌱 **Currently leveling up in:** **Python** for data manipulation, automation, and real-world applications.
 - 👯 **Open to:** Collaborating on data projects and connecting with fellow tech learners.
 - 💬 **Ask me about:** Data analytics fundamentals, transitioning into tech, or learning strategies.
-- 📫 **Reach me at:** [Add your email or LinkedIn link here]
+- 📫 **Reach me at:** mercy.katini@gmail.com | www.linkedin.com/in/mercy-katini
 - ⚡ **Fun fact:** I can crochet! 🧶
