@@ -1,11 +1,8 @@
-## Hi there 👋
+### Hi, I'm Mercy 👋
 
-I'm a Data Analyst transitioning into tech, focused on turning raw data into actionable insights through hands-on projects.
+Data Analyst and **ALX** alum passionate about uncovering stories in data and solving real-world problems. 
 
-- 🎓 **Background:** Graduate of the **ALX Data Analytics** program.
-- 🔭 **Currently working on:** End-to-end data analysis projects and building out my portfolio.
-- 🌱 **Currently leveling up in:** **Python** for data manipulation, automation, and real-world applications.
-- 👯 **Open to:** Collaborating on data projects and connecting with fellow tech learners.
-- 💬 **Ask me about:** Data analytics fundamentals, transitioning into tech, or learning strategies.
-- 📫 **Reach me at:** mercy.katini@gmail.com | www.linkedin.com/in/mercy-katini
-- ⚡ **Fun fact:** I can crochet! 🧶
+Right now, I’m focused on sharpening my **Python** skills and building practical data analytics projects. I love connecting with fellow data enthusiasts, collaborating on open datasets, and sharing notes on breaking into tech.
+
+📫 **Connect with me:**  www.linkedin.com/in/mercy-katini | mercy.katini@gmail.com
+⚡ **Outside of data:** You'll usually find me crocheting 🧶
